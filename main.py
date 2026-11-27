@@ -10,7 +10,8 @@ import os
 from pathlib import Path
 
 # The whole entry: one line, under 200 characters.
-LINE = 'My agent passed the bar, the Turing test, and three coding interviews, then got defeated by a checkbox that says “I am not a robot.”'
+# Revised: "taken down" beats "defeated" — the checkbox wins by knockout.
+LINE = 'My agent passed the bar, the Turing test, and three coding interviews — then got taken down by a checkbox that says “I am not a robot.”'
 
 
 def main() -> None:
